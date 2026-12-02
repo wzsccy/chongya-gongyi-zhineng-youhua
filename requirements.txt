@@ -1,0 +1,5 @@
+numpy
+pandas
+scipy
+openpyxl
+# 直接读取仿真文件需另外安装匹配当前系统的 lsreader

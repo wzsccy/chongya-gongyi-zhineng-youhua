@@ -1,0 +1,12 @@
+# 白名单：仅发布审核过的核心源码与中文说明。
+*
+!*/
+!/.gitignore
+!/README.md
+!/app.py
+!/local_settings.py
+!/pipeline_main.py
+!/requirements.txt
+!/智能优化.spec
+!/隐私说明.md
+!/项目介绍.md
